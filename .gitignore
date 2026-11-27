@@ -1,0 +1,38 @@
+# Local environment and signing material
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local agent state and scratch files
+.codex/
+.agents/
+.local/
+*.log
+*.tmp
+*.swp
+
+# Private or generated evaluation artifacts
+backups/
+screenshots/
+test-results/
+playwright-report/
+*.bak
+*.zip
+*.7z
+
+# Local tooling
+node_modules/
+.venv/
+__pycache__/

@@ -1,0 +1,23 @@
+Interface Forge
+
+Copyright 2026 Sam Douglas Francisco dos Santos
+
+The original Interface Forge contributions, including Design Pro,
+Code Guardian, Motion Pro, and Skill Manager, are licensed under
+the Apache License, Version 2.0 (SPDX: Apache-2.0).
+
+Third-party references
+
+Design Pro cites the Web Content Accessibility Guidelines (WCAG) 2.2, a W3C Recommendation,
+copyright © 2020–2024 World Wide Web Consortium (W3C).
+https://www.w3.org/TR/WCAG22/
+https://www.w3.org/copyright/document-license-2023/
+
+Design Pro cites Linear's Triage documentation and Shopify's Help Center
+documentation for storefront filters and describes examples in its own words.
+https://linear.app/docs/triage
+https://help.shopify.com/en/manual/online-store/themes/customizing-themes/common-customizations/storefront-filters
+
+Third-party documentation remains subject to its respective terms.
+Product and organization names identify the reference sources and remain
+subject to their respective owners' trademark rights.
